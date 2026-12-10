@@ -28,6 +28,5 @@ the git workflow and the privacy rules. `<OWNER>` there is SJ Beard.
   SJ-Beard repositories), not only this repository.
 - Note: because this repository is public, anything written here would be publicly visible, so
   `[assumed]` synthesis drafts go in the private notebook below, not here.
-- Private notes: SJ keeps a private notebook outside this repository (local to SJ's machines, not
-  on GitHub). Drafts and synthesis go there, not here. Never copy anything from it into this
+- Private notes: SJ keeps a private notebook in a separate private repository, not this one. Drafts and synthesis go there, not here. Never copy anything from it into this
   repository or into any feed without SJ's explicit permission for that specific item.
