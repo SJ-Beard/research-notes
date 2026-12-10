@@ -1,0 +1,4 @@
+[submodule "knowledge-import/GunnarZarncke/tsa"]
+	path = knowledge-import/GunnarZarncke/tsa
+	url = https://github.com/GunnarZarncke/knowledge-tsa.git
+	branch = main
