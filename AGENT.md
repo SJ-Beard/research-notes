@@ -26,5 +26,8 @@ the git workflow and the privacy rules. `<OWNER>` there is SJ Beard.
 - Standing: drafts SJ has not read stay out of feeds, along with phone numbers, secrets and credentials
 - Scope: SJ's feed may describe and link to any of SJ's work (papers, value-detect and the other
   SJ-Beard repositories), not only this repository.
-- Note: because this repository is public, anything written here (including `[assumed]` synthesis
-  drafts) is publicly visible. Ask SJ before writing such a draft here.
+- Note: because this repository is public, anything written here would be publicly visible, so
+  `[assumed]` synthesis drafts go in the private notebook below, not here.
+- Private notes: SJ keeps a private notebook outside this repository (local to SJ's machines, not
+  on GitHub). Drafts and synthesis go there, not here. Never copy anything from it into this
+  repository or into any feed without SJ's explicit permission for that specific item.
