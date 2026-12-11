@@ -20,6 +20,8 @@ the git workflow and the privacy rules. `<OWNER>` there is SJ Beard.
 - Feed: https://github.com/GunnarZarncke/knowledge-tsa at `knowledge-import/GunnarZarncke/tsa`
 - Refresh: (a) at the start of a conversation
 - Feed sections: Working on, Blockers, Ideas, Insights, Updates, and conversation extracts SJ confirms
+- Own feed: `sjbeard` at `knowledge-export/sjbeard/`, published to the PUBLIC repository SJ-Beard/knowledge-sjbeard
+  (SJ's choices, 2026-12-11: feed name, public visibility, GitHub profile as contact). First pair 2026-12-11.
 - Forwarding: None
 - Epistemic integration: Draft (follows Draft rules)
 - Exports: (a) ask before saving the export and before the publish
